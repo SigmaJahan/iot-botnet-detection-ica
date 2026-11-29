@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Botnet Detection in IoT Devices with ICA and Random Forest (code)"
+type: software
+authors:
+  - family-names: "Akash"
+    given-names: "Nazmus Sakib"
+  - family-names: "Rouf"
+    given-names: "Shakir"
+  - family-names: "Jahan"
+    given-names: "Sigma"
+  - family-names: "Chowdhury"
+    given-names: "Amlan"
+  - family-names: "Chakrabarty"
+    given-names: "Amitabha"
+  - family-names: "Uddin"
+    given-names: "Jia"
+repository-code: "https://github.com/SigmaJahan/iot-botnet-detection-ica"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Botnet Detection in IoT Devices Using Random Forest Classifier with Independent Component Analysis"
+  authors:
+    - family-names: "Akash"
+      given-names: "Nazmus Sakib"
+    - family-names: "Rouf"
+      given-names: "Shakir"
+    - family-names: "Jahan"
+      given-names: "Sigma"
+    - family-names: "Chowdhury"
+      given-names: "Amlan"
+    - family-names: "Chakrabarty"
+      given-names: "Amitabha"
+    - family-names: "Uddin"
+      given-names: "Jia"
+  journal: "Journal of Information and Communication Technology"
+  volume: 21
+  issue: 2
+  start: 201
+  end: 232
+  year: 2022
+  doi: "10.32890/jict2022.21.2.3"
