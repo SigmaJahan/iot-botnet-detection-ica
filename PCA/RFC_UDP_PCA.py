@@ -7,7 +7,7 @@ dataset_benign = pd.read_csv('benign_traffic.csv', delimiter=',')
 def zerolistmaker(n):
     listofzeros = [0] * n
     return listofzeros
-attack = zerolistmaker(175240)
+attack = zerolistmaker(len(dataset_benign))
 dataset_benign['Attack'] = attack
 dataset_benign.head()
 
@@ -16,16 +16,16 @@ dataset_attack = pd.read_csv('udp.csv', delimiter=',')
 def onelistmaker(n):
     listofones = [1] * n
     return listofones
-attack = onelistmaker(217034)
+attack = onelistmaker(len(dataset_attack))
 dataset_attack['Attack'] = attack
 dataset_attack.head()
 
 #Concat
 df_udp = pd.concat([dataset_benign, dataset_attack])
-X = df_udp.drop('Attack',1)
+X = df_udp.drop('Attack', axis=1)
 y = df_udp['Attack']
 
-from sklearn.cross_validation import train_test_split
+from sklearn.model_selection import train_test_split
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size = 0.25, random_state = 0)
 
 #Normalizing
